@@ -1,0 +1,95 @@
+/* Enhanced Chess UI Styles */
+
+/* Board glow effect */
+.chess-board-glow {
+  box-shadow: 
+    0 0 20px rgba(139, 69, 19, 0.3),
+    0 0 40px rgba(139, 69, 19, 0.2),
+    0 0 60px rgba(139, 69, 19, 0.1);
+}
+
+/* Piece hover effects */
+.chess-piece-hover:hover {
+  filter: brightness(1.1) contrast(1.1);
+  transform: translateY(-2px);
+}
+
+/* Square texture effects */
+.chess-square-light {
+  background: linear-gradient(135deg, #F0D9B5 0%, #F5E6D3 50%, #F0D9B5 100%);
+  position: relative;
+}
+
+.chess-square-dark {
+  background: linear-gradient(135deg, #B58863 0%, #C19A6B 50%, #B58863 100%);
+  position: relative;
+}
+
+.chess-square-light::before,
+.chess-square-dark::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Smooth piece movements */
+.piece-smooth-move {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Enhanced check animation */
+@keyframes enhanced-check-pulse {
+  0%, 100% { 
+    background-color: rgba(239, 68, 68, 0.8);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+  50% { 
+    background-color: rgba(220, 38, 38, 0.9);
+    box-shadow: 0 0 0 15px rgba(239, 68, 68, 0);
+  }
+}
+
+.enhanced-check-pulse {
+  animation: enhanced-check-pulse 1s ease-in-out infinite;
+}
+
+/* Board reflection effect */
+.board-reflection {
+  position: relative;
+}
+
+.board-reflection::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(to bottom, 
+    rgba(0,0,0,0.1) 0%, 
+    rgba(0,0,0,0.05) 50%, 
+    transparent 100%);
+  transform: scaleY(-1);
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Piece selection glow */
+.piece-selected-glow {
+  filter: drop-shadow(0 0 10px rgba(246, 246, 105, 0.8));
+}
+
+/* Move indicator pulse */
+@keyframes move-indicator-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+.move-indicator-pulse {
+  animation: move-indicator-pulse 1.5s ease-in-out infinite;
+}
