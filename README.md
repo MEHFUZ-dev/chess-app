@@ -1,12 +1,13 @@
-# Chess Game
+# 🎮 Multiplayer Chess Game
 
-A fully functional chess web application built with React, TypeScript, and modern UI design. Features complete chess rules validation, move history, captured pieces tracking, and an intuitive drag-and-drop interface.
+A beautiful, modern chess game built with **React**, **TypeScript**, **Vite**, and **Socket.IO**. Features real-time multiplayer gameplay with stunning 3D UI effects.
 
-## Features
+![Chess Game Preview](https://img.shields.io/badge/Status-Complete-brightgreen)
+![React](https://img.shields.io/badge/React-18-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-4-green)
 
-- ✅ **Complete Chess Rules** - Full implementation of chess rules including castling, en passant, pawn promotion
-- 🎯 **Move Validation** - All moves are validated according to official chess rules
-- 🎨 **Modern UI** - Beautiful, responsive design inspired by chess.com
+## ✨ Features
 - 🖱️ **Drag & Drop** - Intuitive piece movement with drag-and-drop support
 - 📝 **Move History** - Complete game notation in algebraic notation
 - ⏱️ **Timer Display** - Game timer for each player (UI ready)
